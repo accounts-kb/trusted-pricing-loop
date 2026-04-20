@@ -1,19 +1,22 @@
 # Trusted Pricing Loop
 
-## Setup
+AI-powered pricing engine for automotive retail and inventory optimization.
 
-### 1. Install dependencies
-pip install -r requirements.txt
+## Overview
 
-### 2. Run backend
-uvicorn app.main:app --reload
+Trusted Pricing Loop is a data-driven system designed to help dealerships optimize pricing decisions using market signals, inventory dynamics, and intelligent modeling.
 
-### 3. Run UI
-streamlit run ui.py
+## Features
 
----
+- Dynamic pricing logic
+- Market-aware decision support
+- Streamlit-based UI for rapid interaction
+- FastAPI-ready backend for integration
 
-## Access
+## Getting Started
 
-Backend: http://localhost:8000/docs
-UI: http://localhost:8501
+### 1. Clone the repo
+
+```bash
+git clone https://github.com/accounts-kb/trusted-pricing-loop.git
+cd trusted-pricing-loop
